@@ -1,0 +1,22 @@
+{
+  "name": "happy",
+  "description": "Skills that pick their own model + effort, run agentic loops, and reduce code — backed by a persistent memory store that keeps context and replies from it across sessions.",
+  "version": "0.1.0",
+  "author": {
+    "name": "nguyenhappy92"
+  },
+  "homepage": "https://github.com/nguyenhappy92/happy-marketplace",
+  "repository": "https://github.com/nguyenhappy92/happy-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "memory",
+    "model-routing",
+    "effort",
+    "hooks",
+    "loops",
+    "code-reduction",
+    "cursor",
+    "claude-code"
+  ]
+}

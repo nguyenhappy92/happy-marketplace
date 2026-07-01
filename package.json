@@ -1,0 +1,22 @@
+{
+  "name": "happy-marketplace",
+  "version": "0.1.0",
+  "description": "A lean skills marketplace for Claude Code and Cursor: skills that route model/effort, run agentic loops, reduce code, and remember context across sessions.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "memory": "node plugins/happy/hooks/memory.mjs",
+    "pipeline": "node plugins/happy/hooks/pipeline.mjs",
+    "test": "node --test plugins/happy/hooks/",
+    "validate": "node -e \"for (const f of ['.claude-plugin/marketplace.json','plugins/happy/.claude-plugin/plugin.json','plugins/happy/config.json','plugins/happy/hooks/hooks.json','plugins/happy/hooks/hooks-cursor.json']) { JSON.parse(require('fs').readFileSync(f,'utf8')); console.log('ok', f); }\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "author": "nguyenhappy92",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nguyenhappy92/happy-marketplace.git"
+  }
+}

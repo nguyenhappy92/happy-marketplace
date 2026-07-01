@@ -1,0 +1,19 @@
+{
+  "name": "happy-marketplace",
+  "displayName": "Happy Marketplace",
+  "version": "0.1.0",
+  "owner": {
+    "name": "nguyenhappy92",
+    "url": "https://github.com/nguyenhappy92/happy-marketplace"
+  },
+  "metadata": {
+    "description": "A lean skills marketplace for Claude Code and Cursor. The 'happy' plugin ships skills that pick their own model + effort, run agentic loops, and reduce code — plus a persistent memory store so the agent keeps context and replies from it across sessions."
+  },
+  "plugins": [
+    {
+      "name": "happy",
+      "source": "./plugins/happy",
+      "description": "Skills that route model/effort, run autonomous loops, and simplify code, wired to a hook-backed memory store that remembers your work and answers from it on the next session."
+    }
+  ]
+}

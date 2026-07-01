@@ -1,0 +1,37 @@
+{
+  "version": "0.1.0",
+  "models": {
+    "default": { "model": "inherit", "effort": "inherit" },
+    "roles": {
+      "plan": { "model": "opus", "effort": "high" },
+      "execute": { "model": "sonnet", "effort": "medium" },
+      "review": { "model": "opus", "effort": "high" },
+      "cheap": { "model": "haiku", "effort": "low" }
+    }
+  },
+  "loop": {
+    "max_iterations": 5,
+    "stop_on_clean_verify": true,
+    "verify_command": null
+  },
+  "pipeline": {
+    "ticket_prefix": "HZ",
+    "steps": ["plan", "track", "implement", "review", "pr"],
+    "review_gate": true,
+    "stop_before_merge": true,
+    "step_models": {
+      "plan": "plan",
+      "track": "execute",
+      "implement": "execute",
+      "review": "review",
+      "pr": "execute"
+    }
+  },
+  "memory": {
+    "enabled": true,
+    "scope": "project",
+    "max_entries": 200,
+    "inject_on_start": 20,
+    "auto_capture": true
+  }
+}

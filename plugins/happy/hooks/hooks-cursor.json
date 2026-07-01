@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "command": "./hooks/run-hook.cmd session-start",
+        "event": "sessionStart",
+        "description": "Load happy bootstrap skill + this project's stored memory"
+      }
+    ]
+  }
+}
